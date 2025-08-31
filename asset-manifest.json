@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dousa-github-app/static/css/main.e6c13ad2.css",
+    "main.js": "/dousa-github-app/static/js/main.4825dbc6.js",
+    "static/js/453.d53c350f.chunk.js": "/dousa-github-app/static/js/453.d53c350f.chunk.js",
+    "index.html": "/dousa-github-app/index.html",
+    "main.e6c13ad2.css.map": "/dousa-github-app/static/css/main.e6c13ad2.css.map",
+    "main.4825dbc6.js.map": "/dousa-github-app/static/js/main.4825dbc6.js.map",
+    "453.d53c350f.chunk.js.map": "/dousa-github-app/static/js/453.d53c350f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.4825dbc6.js"
+  ]
+}
